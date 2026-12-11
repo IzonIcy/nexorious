@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.109.1 (2026-12-11)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Bug fixes
+* fix: give upload routes a 10-minute read deadline and report a read timeout as a timeout by @drzero42 in https://github.com/drzero42/nexorious/pull/1765
+* fix(helm): use rendered resource names in install notes by @suirindo in https://github.com/drzero42/nexorious/pull/1731
+* fix(frontend): make library and pool navigation keyboard- and screen-reader-friendly by @drzero42 in https://github.com/drzero42/nexorious/pull/1777
+
+
+**Full Changelog**: https://github.com/drzero42/nexorious/compare/v0.109.0...v0.109.1
+
 ## 0.109.0 (2026-12-10)
 
 ### Summary
